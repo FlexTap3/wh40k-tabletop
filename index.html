@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer">
+<title>Voxhold: sign in</title><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#131114">
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 30%,#2a2228,#131114 65%);color:#ddd6cc;font:16px/1.5 -apple-system,"Segoe UI",Roboto,sans-serif}
+main{width:min(380px,100%)}h1{margin:0 0 4px;font:600 40px/1.1 Palatino,"Book Antiqua",Georgia,serif;color:#e8c34a}p{margin:0 0 22px;color:#b3aaa1}label{display:block;margin-bottom:6px}
+input[type=password],input[type=text]{width:100%;min-height:48px;padding:10px 12px;font:inherit;color:#f0e9db;background:#0e0c0f;border:1px solid #4a4148;border-radius:8px}input:focus-visible,button:focus-visible{outline:2px solid #e8c34a;outline-offset:2px}
+.see{display:flex;gap:8px;align-items:center;margin:10px 0 18px;font-size:14px;color:#b3aaa1}button{width:100%;min-height:48px;font:600 16px/1 inherit;font-family:inherit;color:#0e0c0f;background:linear-gradient(#e8c34a,#c9a227);border:1px solid #8a6f1c;border-radius:8px;cursor:pointer}button:disabled{opacity:.6;cursor:default}
+#note{min-height:3em;margin:14px 0 0;font-size:14px;color:#f0a48f}#note.ok{color:#b3aaa1}
+</style></head><body><main><h1>Voxhold</h1><p>A private game. Sign in with the password you were given. You only do this once on each device.</p>
+<form id="f" autocomplete="on"><input type="text" name="username" value="voxhold" autocomplete="username" hidden><label for="p">Password</label><input id="p" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" required autofocus>
+<label class="see"><input id="s" type="checkbox"> Show what I type</label><button id="b">Sign in</button></form><p id="note" role="status"></p></main><script src="lock.js"></script></body></html>
