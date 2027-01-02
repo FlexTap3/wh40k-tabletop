@@ -1,6 +1,6 @@
 /* The locked site's service worker. The site holds only scrambled files; once you have signed in on this device, this opens them as the game asks
-   for them, and keeps the scrambled copies so the game works offline. Made into the site by tools/lock/build.mjs. Version 62. */
-const ROOT = new URL('./', self.location.href), STORE = 'voxhold-files-1', MINI = 'wh40k-tabletop-minis-2', VERSION = 62;
+   for them, and keeps the scrambled copies so the game works offline. Made into the site by tools/lock/build.mjs. Version 63. */
+const ROOT = new URL('./', self.location.href), STORE = 'voxhold-files-1', MINI = 'wh40k-tabletop-minis-2', VERSION = 63;
 const OPEN = new Set(['lock.js', 'lock.json', 'm.bin', 'sw.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'robots.txt']); // not secret: fetched as they are
 const TYPE = { html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', mjs: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8', json: 'application/json', svg: 'image/svg+xml', png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp', avif: 'image/avif', ico: 'image/x-icon', wasm: 'application/wasm', mp4: 'video/mp4', glb: 'model/gltf-binary', woff2: 'font/woff2', txt: 'text/plain; charset=utf-8' };
 const te = new TextEncoder(), td = new TextDecoder();
